@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "./static/css/main.e6ca79d0.css",
+    "main.js": "./static/js/main.c25bf8e9.js",
+    "static/js/453.60964392.chunk.js": "./static/js/453.60964392.chunk.js",
+    "static/media/fish.png": "./static/media/fish.ba29a0e34a2864415b94.png",
+    "static/media/heart-nm.png": "./static/media/heart-nm.bd2daaaec507a86405ed.png",
+    "static/media/alarm.mp3": "./static/media/alarm.0dcd99a700c79c1821eb.mp3",
+    "static/media/meditation.png": "./static/media/meditation.c6b1c903e7a432e6fa98.png",
+    "static/media/snacking-cat.png": "./static/media/snacking-cat.13598e6df267581d1e7a.png",
+    "static/media/scrolling.png": "./static/media/scrolling.cd9c263f7ceae1acb139.png",
+    "static/media/standing cat.png": "./static/media/standing cat.853fedfdef85d7aa95cf.png",
+    "static/media/sleepy cat.png": "./static/media/sleepy cat.407140573f8e3c6953ac.png",
+    "static/media/watch.png": "./static/media/watch.be59146d95d3f6918358.png",
+    "static/media/cat face.png": "./static/media/cat face.57c1219a58c67ab67d13.png",
+    "static/media/star.png": "./static/media/star.50e46030ba0aa4fe2f01.png",
+    "static/media/speech buble.png": "./static/media/speech buble.dc0a82cf080d39802991.png",
+    "index.html": "./index.html",
+    "main.e6ca79d0.css.map": "./static/css/main.e6ca79d0.css.map",
+    "main.c25bf8e9.js.map": "./static/js/main.c25bf8e9.js.map",
+    "453.60964392.chunk.js.map": "./static/js/453.60964392.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6ca79d0.css",
+    "static/js/main.c25bf8e9.js"
+  ]
+}
